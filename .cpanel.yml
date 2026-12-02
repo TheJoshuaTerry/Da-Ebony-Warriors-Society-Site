@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/n796175/public_html/
+    - /bin/rsync -a --delete --exclude '.git' --exclude '.cpanel.yml' ./ 
+$DEPLOYPATH
