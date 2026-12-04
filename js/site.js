@@ -52,7 +52,7 @@
     thanks.innerHTML =
       '<p class="text-xs tracking-widest text-gold uppercase">Held on this page</p>' +
       '<h2 class="mt-3 font-display text-4xl">Thank you, ' + name.replace(/[&<>"]/g, "") + '.</h2>' +
-      '<p class="mt-4 text-ivory-dim">Your note is not in an inbox yet. When you publish for real, connect email and this same form can deliver. Until then, write @daebonyworriors.</p>' +
+      '<p class="mt-4 text-ivory-dim">Your note stays on this page until an inbox is connected. Until then, write @daebonyworriors.</p>' +
       '<blockquote class="mt-6 border-l-2 border-gold pl-4 text-ivory"></blockquote>' +
       '<p class="mt-4 text-sm text-ivory-dim"></p>' +
       '<button type="button" class="mt-8 inline-flex h-11 items-center border border-line px-5 text-sm hover:border-gold">Write another</button>';
